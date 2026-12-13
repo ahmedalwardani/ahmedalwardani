@@ -5,7 +5,7 @@
 
 - 👨‍💻 All of my projects are available at [https://github.com/ahmedalwardani](https://github.com/ahmedalwardani)
 
-- 💬 Ask me about **Javascript, AWS, PSQL**
+- 💬 Ask me about **Golang, AWS, Serverless**
 
 - 📫 How to reach me **aalwa049@gmail.com**
 
